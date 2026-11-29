@@ -66,6 +66,17 @@ Install the required dependencies:
 ```bash
 pip install -r requirements.txt
 ```
+## Saved Models and Artifacts
+
+The saved models and experimental artifacts are available
+under the Releases section of this repository.
+
+1. Open Releases.
+2. Download the artifacts ZIP file from release v1.0.0.
+3. Extract the ZIP file into the project directory.
+4. Ensure the saved models are located inside the artifacts/ folder.
+5. Run the required setup and inference cells to test new prompts
+   without retraining the models.
 
 ## How to Run
 
