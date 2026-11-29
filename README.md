@@ -128,9 +128,9 @@ Expand the number of benign prompts containing injection-related trigger words a
 
 ## Team Members
 
-- Manar Mahdi Abbas Almusalam – Team Leader
-- Jawaher Naif Saleh Almussalami
-- Fatimah Essa Ali Albasha
+- Manar Mahdi Almusalam **Team Leader**
+- Jawaher Naif Almussalami
+- Fatimah Essa Albasha
 
 ## References
 
