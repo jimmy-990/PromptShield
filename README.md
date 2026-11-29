@@ -1,13 +1,13 @@
 # PromptShield
 
-PromptShield is an NLP-based system designed to detect prompt injection and jailbreak attempts in Large Language Model (LLM) applications.
+PromptShield is an NLP based system designed to detect prompt injection and jailbreak attempts in Large Language Model (LLM) applications.
 
 ## Project Information
 
-- Course: ARTI 452 – Natural Language Processing
+- Course: ARTI 452 - Natural Language Processing
 - Section: 7FA1
 - Group: 4
-- Project Option: Option 4 – Student-Proposed NLP Project
+- Project Option: Option 4 - Student-Proposed NLP Project
 - Imam Abdulrahman Bin Faisal University
 
 ## Experimental Question
