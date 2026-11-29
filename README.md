@@ -8,7 +8,7 @@ PromptShield is an NLP-based system designed to detect prompt injection and jail
 - Section: 7FA1
 - Group: 4
 - Project Option: Option 4 – Student-Proposed NLP Project
-- University: Imam Abdulrahman Bin Faisal University
+- Imam Abdulrahman Bin Faisal University
 
 ## Experimental Question
 
